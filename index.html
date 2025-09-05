@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recetas Caseras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="logo">
+    <h1>Bon appetit</h1>
+    <h1>Recetas Caseras</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#recetas">Recetas</a>
+      <a href="#contacto">Enviar receta</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h2>Bienvenidos</h2>
+      <p>Aquí encontrarás y compartiras las mejores recetas fáciles y rápidas.</p>
+    </section>
+
+    <section id="recetas">
+      <h2>Recetas disponibles</h2>
+      <article class="receta">
+        <h3>Arroz con pollo</h3>
+        <img src="arrozconpollo.jpg" alt="foto-de-arroz-con-pollo">
+        <p>Un clásico de la cocina latinoamericana.</p>
+        <button class="ver-mas">Ver receta</button>
+      </article>
+      <article class="receta">
+        <h3>Brownies de chocolate</h3>
+        <img src="brownie.jpg" alt="">
+        <p>Deliciosos y fáciles de preparar.</p>
+        <button class="ver-mas">Ver receta</button>
+      </article>
+    </section>
+
+    <section id="contacto">
+      <h2>Envía tu receta</h2>
+      <form id="formulario">
+        <label>Nombre de la receta: <br><input type="text" id="nombreReceta"></label><br>
+        <label>Ingredientes: <br><textarea id="ingredientes"></textarea></label><br>
+        <label>Pasos:<br><textarea id="pasos"></textarea></label><br>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>© 2025 BON APPETIT Recetas Caseras</p>
+  </footer>
+
+  <script src="funcionalidades.js"></script>
+</body>
+</html>
